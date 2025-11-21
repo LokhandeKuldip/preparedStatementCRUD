@@ -1,0 +1,5 @@
+INDEX VERSION 1.134+F:\TAP_JDBC\.metadata\.plugins\org.eclipse.jdt.core
+1865797976.index
+3641264931.index
+2554409552.index
+3182559143.index

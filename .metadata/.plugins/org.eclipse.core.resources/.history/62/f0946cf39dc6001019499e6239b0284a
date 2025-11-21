@@ -1,0 +1,15 @@
+package com.tap;
+
+public class Program1 {
+
+	public static void main(String[] args) {
+		// TODO Auto-generated method stub
+		System.out.println("'Welcome to JDBC");
+		
+//		Load The Driver
+		String url="jdbc:mysql://localhost:3306/tap";
+		String name="root";
+		
+	}
+
+}

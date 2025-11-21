@@ -1,0 +1,4 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<session version="1.0">
+<refactoring comment="Rename Java project &apos;jdbc_practice1&apos; to &apos;jdbc-crud-operations&apos;&#x0D;&#x0A;- Original element: &apos;jdbc_practice1&apos;&#x0D;&#x0A;- Renamed element: &apos;jdbc_practice1&apos;&#x0D;&#x0A;- Update references to refactored element" description="Rename Java project &apos;jdbc_practice1&apos;" flags="7" id="org.eclipse.jdt.ui.rename.java.project" input="=jdbc_practice1" name="jdbc-crud-operations" references="true" stamp="1763706251713" version="1.0"/>
+</session>
