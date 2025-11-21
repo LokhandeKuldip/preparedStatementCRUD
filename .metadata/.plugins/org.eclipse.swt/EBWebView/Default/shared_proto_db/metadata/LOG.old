@@ -1,2 +1,3 @@
-2025/11/21-10:54:52.646 20bc Creating DB F:\TAP_JDBC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata since it was missing.
-2025/11/21-10:54:52.749 20bc Reusing MANIFEST F:\TAP_JDBC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
+2025/11/21-12:23:54.032 cc8 Reusing MANIFEST F:\TAP_JDBC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/MANIFEST-000001
+2025/11/21-12:23:54.033 cc8 Recovering log #3
+2025/11/21-12:23:54.204 cc8 Reusing old log F:\TAP_JDBC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\shared_proto_db\metadata/000003.log 

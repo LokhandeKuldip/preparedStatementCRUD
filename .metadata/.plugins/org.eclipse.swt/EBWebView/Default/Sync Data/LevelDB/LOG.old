@@ -1,2 +1,3 @@
-2025/11/21-10:54:52.214 2d90 Creating DB F:\TAP_JDBC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB since it was missing.
-2025/11/21-10:54:52.327 2d90 Reusing MANIFEST F:\TAP_JDBC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001
+2025/11/21-12:23:53.449 1b20 Reusing MANIFEST F:\TAP_JDBC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/MANIFEST-000001
+2025/11/21-12:23:53.493 1b20 Recovering log #3
+2025/11/21-12:23:53.865 1b20 Reusing old log F:\TAP_JDBC\.metadata\.plugins\org.eclipse.swt\EBWebView\Default\Sync Data\LevelDB/000003.log 
